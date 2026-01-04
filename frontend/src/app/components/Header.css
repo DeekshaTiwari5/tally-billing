@@ -1,0 +1,48 @@
+/* Header.css */
+.header {
+  background-color:rgb(42, 103, 175);
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 0 auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  display: block;
+}
+
+.options ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.options li {
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 10px;
+  transition: background 0.3s ease;
+}
+
+.options li:hover {
+  background-color: #eee;
+  color: #000;
+  border-radius: 4px;
+}
+.company{
+  background-color: rgb(159, 201, 245);
+  color: #000;
+     display: flex;
+    justify-content: center;
+    margin-bottom: -9px;
+}
